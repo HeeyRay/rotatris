@@ -13,6 +13,7 @@ Formerly Rotatris / Orbit Drop.
 | Build | Added | Play |
 |---|---|---|
 | **Rotorbomb 05 (latest)** | Dec 2026 | [Play](https://heeyray.github.io/rotatris/rotorbomb_05.html) |
+| Orbit Drop (between 04 and 05) | Dec 2026 | [Play](https://heeyray.github.io/rotatris/orbit_drop.html) |
 | Rotatris bomb 04 | Nov 2026 | [Play](https://heeyray.github.io/rotatris/rotatris_bomb_04.html) |
 | Rotatris bomb (first bomb version) | Oct 2026 | [Play](https://heeyray.github.io/rotatris/rotatris_bomb.html) |
 | Rotatris (original centre-gravity version) | Oct 2026 | [Play](https://heeyray.github.io/rotatris/Rotatris.html) |
