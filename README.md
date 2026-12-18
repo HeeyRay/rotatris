@@ -4,19 +4,19 @@ Codename for a Tetris-like, one-thumb portrait phone game: you rotate the base w
 
 Formerly Rotatris / Orbit Drop.
 
-## ▶ [Play the latest version](https://heeyray.github.io/rotatris/)
+## ▶ [Play the latest version](https://heeyray.github.io/rotorbomb/)
 
-[heeyray.github.io/rotatris](https://heeyray.github.io/rotatris/) always opens the newest build (currently **Rotorbomb 05**).
+[heeyray.github.io/rotorbomb](https://heeyray.github.io/rotorbomb/) always opens the newest build (currently **Rotorbomb 05**).
 
 ## All versions
 
 | Build | Added | Play |
 |---|---|---|
-| **Rotorbomb 05 (latest)** | Dec 2026 | [Play](https://heeyray.github.io/rotatris/rotorbomb_05.html) |
-| Orbit Drop (between 04 and 05) | Dec 2026 | [Play](https://heeyray.github.io/rotatris/orbit_drop.html) |
-| Rotatris bomb 04 | Nov 2026 | [Play](https://heeyray.github.io/rotatris/rotatris_bomb_04.html) |
-| Rotatris bomb (first bomb version) | Oct 2026 | [Play](https://heeyray.github.io/rotatris/rotatris_bomb.html) |
-| Rotatris (original centre-gravity version) | Oct 2026 | [Play](https://heeyray.github.io/rotatris/Rotatris.html) |
+| **Rotorbomb 05 (latest)** | Dec 2026 | [Play](https://heeyray.github.io/rotorbomb/rotorbomb_05.html) |
+| Orbit Drop (between 04 and 05) | Dec 2026 | [Play](https://heeyray.github.io/rotorbomb/orbit_drop.html) |
+| Rotatris bomb 04 | Nov 2026 | [Play](https://heeyray.github.io/rotorbomb/rotatris_bomb_04.html) |
+| Rotatris bomb (first bomb version) | Oct 2026 | [Play](https://heeyray.github.io/rotorbomb/rotatris_bomb.html) |
+| Rotatris (original centre-gravity version) | Oct 2026 | [Play](https://heeyray.github.io/rotorbomb/Rotatris.html) |
 
 ## Adding a new version
 
