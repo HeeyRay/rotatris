@@ -4,12 +4,21 @@ Codename for a Tetris-like, one-thumb portrait phone game: you rotate the base w
 
 Formerly Rotatris / Orbit Drop.
 
-## Play
+## ▶ [Play the latest version](https://heeyray.github.io/rotatris/)
 
-Latest: https://heeyray.github.io/rotatris/rotorbomb_05
+[heeyray.github.io/rotatris](https://heeyray.github.io/rotatris/) always opens the newest build (currently **Rotorbomb 05**).
 
-Older versions:
+## All versions
 
-- https://heeyray.github.io/rotatris/Rotatris
-- https://heeyray.github.io/rotatris/rotatris_bomb
-- https://heeyray.github.io/rotatris/rotatris_bomb_04
+| Build | Added | Play |
+|---|---|---|
+| **Rotorbomb 05 (latest)** | Dec 2026 | [Play](https://heeyray.github.io/rotatris/rotorbomb_05.html) |
+| Rotatris bomb 04 | Nov 2026 | [Play](https://heeyray.github.io/rotatris/rotatris_bomb_04.html) |
+| Rotatris bomb (first bomb version) | Oct 2026 | [Play](https://heeyray.github.io/rotatris/rotatris_bomb.html) |
+| Rotatris (original centre-gravity version) | Oct 2026 | [Play](https://heeyray.github.io/rotatris/Rotatris.html) |
+
+## Adding a new version
+
+1. Upload the new HTML file (e.g. `rotorbomb_06.html`).
+2. In `index.html`, replace every `rotorbomb_05.html` with the new file name.
+3. Add a row to the top of the table above and move **(latest)** to it.
